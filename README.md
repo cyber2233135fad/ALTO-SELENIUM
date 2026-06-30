@@ -1,2 +1,1 @@
-# ALTO-SELENIUM
-ALTO SELENIUM
+# auto-selenium-v1
